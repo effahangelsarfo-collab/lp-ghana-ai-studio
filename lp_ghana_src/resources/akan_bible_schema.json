@@ -1,0 +1,85 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://lpghana.example/schemas/akan_bible.schema.json",
+  "title": "LP Ghana Akan Bible",
+  "description": "Structured Akan (Twi / Fante) Bible format for the LP Ghana dual-language engine. Every Akan book name is resolved 1:1 to OpenLP's canonical book_reference_id via openlp.plugins.bibles.lib.akan_books, so an imported Akan Bible lines up verse-for-verse with an English Bible (e.g. 'Yohane' -> John, id 43).",
+  "type": "object",
+  "required": ["books"],
+  "additionalProperties": true,
+  "properties": {
+    "name": { "type": "string", "description": "Display name of the Bible, e.g. 'Bibilia Kronkron (Twi)'." },
+    "abbreviation": { "type": "string", "description": "Short code, e.g. 'TW'." },
+    "language": { "type": "string", "description": "ISO 639 code for Akan.", "default": "ak" },
+    "dialect": {
+      "type": "string",
+      "enum": ["asante_twi", "akuapem_twi", "fante"],
+      "description": "Akan dialect of this translation."
+    },
+    "copyright": { "type": "string" },
+    "permissions": { "type": "string" },
+    "books": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/book" }
+    }
+  },
+  "definitions": {
+    "book": {
+      "type": "object",
+      "required": ["chapters"],
+      "properties": {
+        "book": { "type": "string", "description": "English book name or abbreviation, e.g. 'John' or 'Gen'." },
+        "book_akan": { "type": "string", "description": "Akan book name, e.g. 'Yohane', 'Genesiso', 'Nwomkro'." },
+        "chapters": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/chapter" }
+        }
+      }
+    },
+    "chapter": {
+      "type": "object",
+      "required": ["chapter", "verses"],
+      "properties": {
+        "chapter": { "type": "integer", "minimum": 1 },
+        "n": { "type": "integer", "description": "Alternative key for chapter number (XML-style)." },
+        "verses": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/verse" }
+        }
+      }
+    },
+    "verse": {
+      "type": "object",
+      "required": ["verse", "text"],
+      "properties": {
+        "verse": { "type": "integer", "minimum": 1 },
+        "n": { "type": "integer", "description": "Alternative key for verse number (XML-style)." },
+        "text": { "type": "string", "description": "Verse text in Akan." }
+      }
+    }
+  },
+  "examples": [
+    {
+      "name": "Bibilia Kronkron (Twi) - Sample",
+      "abbreviation": "TW",
+      "language": "ak",
+      "dialect": "asante_twi",
+      "copyright": "(c) Bible Society of Ghana",
+      "permissions": "Used by permission",
+      "books": [
+        {
+          "book": "John",
+          "book_akan": "Yohane",
+          "chapters": [
+            {
+              "chapter": 3,
+              "verses": [
+                { "verse": 16, "text": "Na Nyankopɔn dadaw ne asɛm yi: ɔdɔɔ wiase nyinaa ma omaa ne Ba a ɔhoɔfɛ ko a, na obiara a ɔgye no di no nna ɔannyɛ awu, na mmom nna ɔanya nkwa a enni awiei." }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

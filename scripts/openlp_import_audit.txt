@@ -1,0 +1,66 @@
+========================================================================
+OPENLP THIRD-PARTY IMPORT AUDIT
+========================================================================
+OpenLP .py files scanned : 335
+Distinct top-level imports: 105
+Third-party top-level     : 40
+Bundle entries (PYZ+CArch): 12704
+
+--- third-party top-level packages: installed / in bundle ---
+  PySide6                      installed=True  bundle=True  OK
+  Pyro5                        installed=False bundle=False not-installed
+  alembic                      installed=True  bundle=True  OK
+  applescript                  installed=False bundle=False not-installed
+  bs4                          installed=True  bundle=True  OK
+  chardet                      installed=True  bundle=True  OK
+  com                          installed=False bundle=False not-installed
+  distro                       installed=False bundle=False not-installed
+  enchant                      installed=False bundle=False not-installed
+  faster_whisper               installed=True  bundle=True  OK
+  flask                        installed=True  bundle=True  OK
+  flask_cors                   installed=True  bundle=True  OK
+  hatchling                    installed=False bundle=False not-installed
+  icu                          installed=False bundle=False not-installed
+  lxml                         installed=True  bundle=True  OK
+  mako                         installed=True  bundle=True  OK
+  numpy                        installed=True  bundle=True  OK
+  packaging                    installed=True  bundle=True  OK
+  platformdirs                 installed=True  bundle=True  OK
+  pyodbc                       installed=False bundle=False not-installed
+  pysword                      installed=False bundle=False not-installed
+  pywintypes                   installed=True  bundle=True  OK
+  qdarkstyle                   installed=True  bundle=True  OK
+  qrcode                       installed=True  bundle=True  OK
+  qtawesome                    installed=True  bundle=True  OK
+  requests                     installed=True  bundle=True  OK
+  serializers                  installed=False bundle=False not-installed
+  sounddevice                  installed=True  bundle=True  OK
+  sqlalchemy                   installed=True  bundle=True  OK
+  transformers                 installed=False bundle=False not-installed
+  uno                          installed=False bundle=False not-installed
+  unohelper                    installed=False bundle=False not-installed
+  waitress                     installed=True  bundle=True  OK
+  websocket                    installed=True  bundle=True  OK
+  websockets                   installed=True  bundle=True  OK
+  werkzeug                     installed=True  bundle=True  OK
+  win32api                     installed=True  bundle=False MISSING
+  win32com                     installed=True  bundle=True  OK
+  win32con                     installed=True  bundle=True  OK
+  win32gui                     installed=True  bundle=False MISSING
+
+--- explicit submodule imports (dotted) absent from bundle but installed ---
+  PySide6.QtCore
+  PySide6.QtGui
+  PySide6.QtMultimedia
+  PySide6.QtMultimediaWidgets
+  PySide6.QtNetwork
+  PySide6.QtPdf
+  PySide6.QtWidgets
+  alembic.migration
+  chardet.universaldetector
+  qrcode.image.svg
+  sqlalchemy.ext.declarative
+  sqlalchemy.ext.hybrid
+
+=== MISSING TOP-LEVEL: win32api, win32gui ===
+=== MISSING SUBMODULES: PySide6.QtCore, PySide6.QtGui, PySide6.QtMultimedia, PySide6.QtMultimediaWidgets, PySide6.QtNetwork, PySide6.QtPdf, PySide6.QtWidgets, alembic.migration, chardet.universaldetector, qrcode.image.svg, sqlalchemy.ext.declarative, sqlalchemy.ext.hybrid ===

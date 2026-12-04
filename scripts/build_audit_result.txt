@@ -1,0 +1,31 @@
+=== static build audit start ===
+syntax checks done
+hiddenimport checks done
+entry symbol check done
+dispatch checks done
+spec checks done
+archive checks done
+[OK  ] syntax OK: lp_ghana_ai_app.py
+[OK  ] syntax OK: scripture_parser.py
+[OK  ] syntax OK: lp_dispatcher.py
+[OK  ] syntax OK: lp_ghana_listener.py
+[OK  ] syntax OK: run_lp_ghana_ai.py
+[OK  ] syntax OK: rebrand.py
+[OK  ] syntax OK: lp_ghana_src\openlp\__main__.py
+[FAIL] hiddenimport NOT found: pygments
+[FAIL] hiddenimport NOT found: pyodbc
+[OK  ] openlp.__main__.start() defined
+[OK  ] main() handles --headless-check
+[OK  ] main() handles --run-suite
+[OK  ] main() handles --run-e2e
+[OK  ] main() handles --run-lp-ghana
+[OK  ] find_project_root has frozen/_MEIPASS handling
+[OK  ] stdio reconfigure uses detach()
+[OK  ] spec contains ('lp_ghana_src', 'lp_ghana_src')
+[OK  ] spec contains akan_books.py
+[OK  ] spec contains hiddenimports
+[OK  ] archive has lp_ghana_ai_app
+[FAIL] archive MISSING scripture_parser
+[OK  ] archive has akan_books.py
+[OK  ] archive total=7372 openlp=1229 lp_ghana_src=1576
+FAILS=3 WARNS=0 TOTAL=23

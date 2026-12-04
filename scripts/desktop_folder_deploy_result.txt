@@ -1,0 +1,25 @@
+[22:50:37] === desktop_folder_deploy start ===
+[22:50:37] created C:\Users\DELL\Desktop\LP Ghana AI
+[22:50:37]   copied file: lp_ghana_ai_app.py
+[22:50:37]   copied file: lp_dispatcher.py
+[22:50:37]   copied file: lp_ghana_listener.py
+[22:50:37]   copied file: run_lp_ghana_ai.py
+[22:50:37]   copied file: scripture_parser.py
+[22:50:37]   copied file: rebrand.py
+[22:50:37]   copied file: requirements.txt
+[22:50:37]   copied file: LPGhanaAI.spec
+[22:50:38]   copied file: lp_dispatcher.bat
+[22:50:38]   copied file: lp_ghana_launcher.bat
+[22:50:38]   copied file: lpghanaapp.bat
+[22:50:38]   copied file: run_listener.bat
+[22:50:38]   copied file: run_lp_ghana.bat
+[22:50:38]   copied file: run_lp_ghana_ai.bat
+[22:50:38]   copied file: run_lp_ghana_ai_app.bat
+[22:50:38]   copied file: scripture_parser.bat
+[22:50:38] copying lp_ghana_src: C:\Users\DELL\WorkBuddy AI\2026-11-11-15-05-59\lp_ghana_src -> C:\Users\DELL\Desktop\LP Ghana AI\lp_ghana_src
+[22:50:55]   lp_ghana_src: copied 965 files
+[22:50:55] copying data: C:\Users\DELL\WorkBuddy AI\2026-11-11-15-05-59\data -> C:\Users\DELL\Desktop\LP Ghana AI\data
+[22:50:56]   data: copied 10 files
+[22:50:56] copying scripts: C:\Users\DELL\WorkBuddy AI\2026-11-11-15-05-59\scripts -> C:\Users\DELL\Desktop\LP Ghana AI\scripts
+[22:50:56]   scripts: copied 17 files
+[22:50:56] copying venv: C:\Users\DELL\WorkBuddy AI\2026-11-11-15-05-59\venv -> C:\Users\DELL\Desktop\LP Ghana AI\venv

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments and secrets
+venv/
+.venv/
+.env
+*.key
+*.pem
+
+# Build output and old launchers
+build*/
+dist*/
+exe_backup_*/
+stale_dist_backup/
+*.exe
+*.msi
+*.bak
+LPGhanaAI*.spec
+hello_build_probe.spec
+
+# Runtime logs and local state
+*.log
+*_log.txt
+*_err.txt
+e2e_log.txt
+vlog.txt
+ferr.txt
+sp_err.txt
+qt_err.txt
+pythonw_probe.txt
+recycle_test.txt
+studio_view_prefs.json
+config/
+
+# WorkBuddy local project data
+.workbuddy-ai/
+
+# Nested source repository metadata: keep the files, not the embedded .git
+lp_ghana_src/.git/
+lp_ghana_src/.git_nested_backup/

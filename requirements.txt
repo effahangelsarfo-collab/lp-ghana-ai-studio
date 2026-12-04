@@ -1,0 +1,79 @@
+# LP Ghana (formerly OpenLP) - Python / Qt execution environment requirements
+#
+# Create the environment:
+#     python -m venv venv
+#     venv\Scripts\activate        (Windows)   |  source venv/bin/activate (Linux/macOS)
+#     pip install -r requirements.txt
+#
+# NOTE: the project venv already has the core stack installed (including the
+# GPU ASR packages below). If PyPI is unreachable from a build sandbox, run the
+# `pip install -r requirements.txt` step on a machine with internet access.
+
+# --- OpenLP / LP Ghana core dependencies (from pyproject.toml) ---
+alembic
+beautifulsoup4
+chardet
+flask
+flask-cors
+lxml
+Mako
+packaging
+pillow
+platformdirs
+PySide6==6.10.3 ; platform_system == 'Windows' or platform_system == 'Darwin'
+PySide6 ; platform_system == 'Linux'
+qrcode
+QtAwesome
+requests
+SQLAlchemy>=1.4
+waitress
+websocket-client
+websockets
+
+# Platform-specific (kept here for reference; uncomment if targeting that OS)
+# distro ; platform_system == 'Linux'
+# PyICU ; platform_system != 'Windows'
+# pywin32 ; platform_system == 'Windows'
+# pyodbc ; platform_system == 'Windows'
+# pysword
+
+# --- LP Ghana "Live AI Audio Listener" (GPU ASR & Auto-Projection) ---
+# 16 kHz mono PCM capture and array processing
+numpy
+sounddevice
+# GPU-accelerated local ASR. faster-whisper executes through CTranslate2;
+# CUDA int8 needs a compatible NVIDIA driver plus CUDA/cuDNN runtime libraries.
+faster-whisper
+# Windows only: CTranslate2 bundles cudnn64_9.dll but loads cublas64_12.dll
+# from the system at inference time. A CPU-only torch wheel does NOT provide it.
+# lp_ghana_listener._prepare_cuda_dlls() registers this wheel's bin/ folder.
+nvidia-cublas-cu12==12.9.1.4 ; platform_system == 'Windows'
+# Installed per deployment specification; faster-whisper does not import torch.
+torch
+# Optional alternative (not used by lp_ghana_listener.py):
+# openai-whisper
+# Optional Twi ASR adapter only (requires a separately validated model id):
+# transformers
+# WebSocket STT client (Abena AI / generic streaming endpoints)
+websockets
+# HTTP client for the /api/v2/ remote control
+requests
+
+# --- Fuzzy Scripture & Intent Parser (scripture_parser.py) ---
+# rapidfuzz.process.extractOne at an 85% similarity cutoff resolves spoken
+# English/Akan book names and typical Whisper misspellings from live ASR text.
+rapidfuzz
+
+# --- Phase 4: Remote API v2 dispatcher + unified master pipeline ---
+# lp_dispatcher.py / run_lp_ghana_ai.py use the `requests` entry above (HTTP
+# client for /api/v2/core/login, /core/system and /controller/display-bible).
+# No extra packages are needed. Configuration is read from .env (see
+# .env.example) or lp_ghana_ai.json; both are parsed with the standard library.
+#
+# Launch:   run_lp_ghana_ai.bat
+# Dry run:  python run_lp_ghana_ai.py --test "Yɛnkan Yohane ti 3 nkyekyɛm 16"
+
+# --- Songs tab: sheet-by-sheet bulk .xlsx import (optional) ---
+# Each worksheet becomes one song. The app still starts and imports .txt
+# sheets safely if this package is not installed.
+openpyxl

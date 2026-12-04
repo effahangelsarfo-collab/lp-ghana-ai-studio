@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "title": "Amazing Grace",
+      "category": "Hymns",
+      "stanzas": [
+        {
+          "label": "Verse 1",
+          "text": "x"
+        },
+        {
+          "label": "Chorus",
+          "text": "y"
+        },
+        {
+          "label": "Bridge",
+          "text": "z"
+        },
+        {
+          "label": "Outro",
+          "text": "w"
+        }
+      ]
+    }
+  ]
+}

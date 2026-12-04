@@ -1,0 +1,37 @@
+{
+  "name": "Bibilia Kronkron (Twi) - Sample",
+  "abbreviation": "TW",
+  "language": "ak",
+  "dialect": "asante_twi",
+  "copyright": "(c) Bible Society of Ghana - sample extract",
+  "permissions": "Used by permission (sample only)",
+  "books": [
+    {
+      "book": "Genesis",
+      "book_akan": "Genesiso",
+      "chapters": [
+        {
+          "chapter": 1,
+          "verses": [
+            { "verse": 1, "text": "Ehɔ na ɛhyɛaseɛ, Onyankopɔn bɔɔ ɔsorɔ ne asaase." },
+            { "verse": 2, "text": "Asaase nso yɛɛ dammeremma na emu maa huu, na Onyankopɔn honhom no sɔɔ nsuo a ɛwɔ soɔ no so." }
+          ]
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "book_akan": "Yohane",
+      "chapters": [
+        {
+          "chapter": 3,
+          "verses": [
+            { "verse": 16, "text": "Na Nyankopɔn dadaw ne asɛm yi: ɔdɔɔ wiase nyinaa ma omaa ne Ba a ɔhoɔfɛ ko a, na obiara a ɔgye no di no nna ɔannyɛ awu, na mmom nna ɔanya nkwa a enni awiei." },
+            { "verse": 17, "text": "Na Onyankopɔn semm somaa ne Ba no na wiase soɔ ara soɛre, na mmom sɛ ɔbɛgye wiase no nkwa." },
+            { "verse": 18, "text": "Obiara a ɔgye no di no nya atɛnkyɛn, na nea ɔnnye no nni no anya atɛnkyɛn dada, efisɛ ɔnnye Nyankopɔn Ba a ɔhoɔfɛ no nni." }
+          ]
+        }
+      ]
+    }
+  ]
+}
